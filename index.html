@@ -241,6 +241,39 @@ input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--butt
 @media(max-width:760px){.guide-intro,.guide-section{padding:14px}.guide-section{scroll-margin-top:90px}.guide-section-head{gap:8px}.guide-section-head h3{font-size:1rem}.guide-template{padding:10px 12px}.guide-template-text{font-size:14px}.guide-toc-links button{font-size:11px}.guide-actions button{flex:1}.guide-steps li{padding-left:32px}.guide-intro{margin-top:10px}}
 </style>
 
+<style id="desktop-sidebar-collapse-style">
+/* Desktop icon rail: keep the original mobile menu and study data independent. */
+.rail .desktop-sidebar-toggle{display:none}
+@media(min-width:801px){
+  .app{transition:grid-template-columns .25s ease}
+  .rail{overflow-x:hidden}
+  .rail .logo{padding-inline:2px;gap:7px;min-width:0}
+  .rail .logo .logomark{flex:0 0 38px}
+  .rail .logo .sidebar-brand-copy{min-width:0;flex:1;overflow:hidden}
+  .rail .logo .sidebar-brand-copy b,.rail .logo .sidebar-brand-copy small{white-space:nowrap}
+  .rail .desktop-sidebar-toggle{display:grid;place-items:center;flex:0 0 30px;width:30px;height:32px;padding:0;margin-left:auto;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--blue)}
+  .rail .desktop-sidebar-toggle:hover{background:var(--blue-soft);border-color:var(--line)}
+  .desktop-sidebar-toggle svg{width:20px;height:20px;display:block}
+  .app.rail-collapsed{grid-template-columns:72px minmax(0,1fr)}
+  .app.rail-collapsed .rail{padding-inline:9px}
+  .app.rail-collapsed .rail .logo{justify-content:center;min-height:38px;padding-inline:0}
+  .app.rail-collapsed .rail .logo .logomark,.app.rail-collapsed .rail .sidebar-brand-copy{display:none}
+  .app.rail-collapsed .rail .desktop-sidebar-toggle{margin:0;width:40px;height:38px;flex-basis:40px}
+  .app.rail-collapsed .rail .navlabel,.app.rail-collapsed .rail .navbtn>span:not(.dash-icon),.app.rail-collapsed .rail .sidebar-skill-label,.app.rail-collapsed .rail .navparts,.app.rail-collapsed .rail .navskill summary::after{display:none}
+  .app.rail-collapsed .rail .navbtn,.app.rail-collapsed .rail .dash-subnav .navskill summary{justify-content:center;gap:0;padding:10px 0;min-height:44px}
+  .app.rail-collapsed .rail .navskill{background:transparent;border-color:transparent}
+  .app.rail-collapsed .rail .navbtn .dash-icon,.app.rail-collapsed .rail .dash-subnav .navskill summary .dash-icon{width:21px;height:21px}
+  .app.rail-collapsed .rail .simple-other{margin-top:6px}
+}
+@media(min-width:801px) and (max-width:1100px){
+  .rail .logo{gap:5px;padding-inline:0}
+  .rail .logo .logomark{width:32px;height:32px;flex-basis:32px}
+  .rail .logo b{font-size:1rem}
+  .rail .logo .dash-brand-sub{font-size:8px;letter-spacing:.06em}
+  .rail .desktop-sidebar-toggle{flex-basis:28px;width:28px}
+}
+@media(prefers-reduced-motion:reduce){.app{transition:none!important}}
+</style>
 </head><body><div class="app"><aside class="rail"><div class="logo"><div class="logomark">B2</div><div><b>Aptis ESOL</b></div><button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="appNav" aria-label="Mở hoặc đóng menu">☰ Menu</button></div><nav id="appNav" aria-label="Menu chính"><div class="navgroup"><button class="navbtn selected" data-page="home"><span class="navicon">◈</span>Trang chủ</button></div><div class="navlabel navsection">Học &amp; luyện kỹ năng</div><div class="navgroup" id="skillNav"><details class="navskill" data-skill-group="Reading"><summary><span class="navicon">▤</span>Reading</summary><div class="navparts"><button class="navpart" data-nav-skill="Reading" data-nav-part="1"><span class="partname">P1 · Điền từ</span><small>0/20</small></button><button class="navpart" data-nav-skill="Reading" data-nav-part="2"><span class="partname">P2 · Sắp xếp câu</span><small>0/20</small></button><button class="navpart" data-nav-skill="Reading" data-nav-part="3"><span class="partname">P3 · Ghép ý kiến</span><small>0/20</small></button><button class="navpart" data-nav-skill="Reading" data-nav-part="4"><span class="partname">P4 · Ghép tiêu đề</span><small>0/20</small></button></div></details><details class="navskill" data-skill-group="Listening"><summary><span class="navicon">♪</span>Listening</summary><div class="navparts"><button class="navpart" data-nav-skill="Listening" data-nav-part="1"><span class="partname">P1 · Nghe chi tiết</span><small>0/20</small></button><button class="navpart" data-nav-skill="Listening" data-nav-part="2"><span class="partname">P2 · Ghép thông tin</span><small>0/20</small></button><button class="navpart" data-nav-skill="Listening" data-nav-part="3"><span class="partname">P3 · Ghép quan điểm</span><small>0/20</small></button><button class="navpart" data-nav-skill="Listening" data-nav-part="4"><span class="partname">P4 · Nghe độc thoại</span><small>0/20</small></button></div></details><details class="navskill" data-skill-group="Speaking"><summary><span class="navicon">◉</span>Speaking</summary><div class="navparts"><button class="navpart" data-nav-skill="Speaking" data-nav-part="1"><span class="partname">P1 · Về bản thân</span><small>0/20</small></button><button class="navpart" data-nav-skill="Speaking" data-nav-part="2"><span class="partname">P2 · Mô tả ảnh</span><small>0/20</small></button><button class="navpart" data-nav-skill="Speaking" data-nav-part="3"><span class="partname">P3 · So sánh ảnh</span><small>0/20</small></button><button class="navpart" data-nav-skill="Speaking" data-nav-part="4"><span class="partname">P4 · Nói 2 phút</span><small>0/20</small></button></div></details><details class="navskill" data-skill-group="Writing"><summary><span class="navicon">✎</span>Writing</summary><div class="navparts"><button class="navpart" data-nav-skill="Writing" data-nav-part="1"><span class="partname">P1 · Trả lời ngắn</span><small>0/20</small></button><button class="navpart" data-nav-skill="Writing" data-nav-part="2"><span class="partname">P2 · Viết đoạn ngắn</span><small>0/20</small></button><button class="navpart" data-nav-skill="Writing" data-nav-part="3"><span class="partname">P3 · Viết 3 phản hồi</span><small>0/20</small></button><button class="navpart" data-nav-skill="Writing" data-nav-part="4"><span class="partname">P4 · Viết hai email</span><small>0/20</small></button></div></details></div><div class="navgroup"><button class="navbtn" data-page="knowledge"><span class="navicon">▧</span>Kho kiến thức</button><button class="navbtn" data-page="core"><span class="navicon">Aa</span>Grammar &amp; Vocabulary</button></div><div class="navlabel navsection">Ôn tập &amp; đánh giá</div><div class="navgroup"><button class="navbtn" data-page="vocab"><span class="navicon">◇</span>Sổ tay ôn tập</button><button class="navbtn" data-page="mock"><span class="navicon">◷</span>Thi thử</button></div><div class="navgroup march-nav-settings"><button class="navbtn" data-page="settings"><span class="navicon">⚙</span>Cài đặt</button></div></nav><div class="rail-foot"><strong>APTIS ESOL GENERAL</strong><p>Mục tiêu B2 · Luyện đều cả 5 thành phần.</p><small>Học liệu tự soạn + nguồn chính thức. Không liên kết với British Council.</small></div></aside><div class="workspace"><header class="topbar"><div class="crumb">Aptis ESOL / <strong id="crumb">Trang chủ</strong></div><div class="top-actions"><button id="flowReturn" class="smallbtn flow-return" hidden></button><span class="local-pill" id="localStatus">Lưu trên thiết bị</span><button class="smallbtn" id="themeBtn" aria-label="Đổi giao diện">☾ Giao diện</button></div></header><main class="content">
 <section id="page-home" class="page"><div id="homeBody"></div></section>
 
@@ -934,6 +967,57 @@ const dashNav=$('appNav'),dashOriginalSkills=$('skillNav');dashNav.replaceChildr
 function dashNavBtn(host,p,label,icon,cls='navbtn'){const b=button(host,'',()=>{},cls);b.dataset.page=p;dashIcon(b,icon);add(b,'span','',label);return b}
 const dashTop=add(dashNav,'div','navgroup dash-navgroup');dashNavBtn(dashTop,'home','Trang chủ','home');add(dashNav,'div','navlabel dash-nav-label','KỸ NĂNG');dashNav.append(dashOriginalSkills);dashOriginalSkills.classList.add('dash-subnav');for(const g of dashOriginalSkills.querySelectorAll('[data-skill-group]')){const sm=g.querySelector('summary'),old=sm.querySelector('.navicon');if(old){const icon=dashIcon(sm,g.dataset.skillGroup);old.replaceWith(icon);}}const dashOther=add(dashNav,'div','navgroup dash-navgroup simple-other');dashNavBtn(dashOther,'knowledge','Kho kiến thức','knowledge');dashNavBtn(dashOther,'mock','Thi thử','mock');dashNavBtn(dashOther,'settings','Cài đặt','settings');
 const logo=document.querySelector('.logo');logo.querySelector('.logomark').replaceChildren();dashIcon(logo.querySelector('.logomark'),'cap');logo.querySelector('b').textContent='Aptis Study';const logoSub=add(logo.querySelector('b').parentElement,'small','dash-brand-sub','APTIS ESOL · B2');
+
+// Desktop sidebar preference. This does not change the mobile menu or learning progress.
+(function initDesktopSidebar(){
+  const shell=document.querySelector('.app');
+  const rail=shell.querySelector('.rail');
+  const header=rail.querySelector('.logo');
+  const nav=document.getElementById('appNav');
+  const desktop=window.matchMedia('(min-width: 801px)');
+  const storageKey='aptis-study-desktop-sidebar-collapsed';
+  header.querySelector('b').parentElement.classList.add('sidebar-brand-copy');
+  const toggle=document.createElement('button');
+  toggle.type='button';toggle.id='desktopSidebarToggle';toggle.className='desktop-sidebar-toggle';
+  toggle.setAttribute('aria-controls','appNav');
+  header.insertBefore(toggle,document.getElementById('menuToggle'));
+  let collapsed=false;
+  try{collapsed=localStorage.getItem(storageKey)==='1'}catch{}
+  function renderSidebar(){
+    shell.classList.toggle('rail-collapsed',collapsed);
+    const label=collapsed?'Mở rộng menu':'Thu gọn menu';
+    toggle.title=label;toggle.setAttribute('aria-label',label);
+    toggle.setAttribute('aria-expanded',String(!collapsed));
+    toggle.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/><path d="'+(collapsed?'m14 9 3 3-3 3':'m17 9-3 3 3 3')+'"/></svg>';
+  }
+  function setCollapsed(value){
+    collapsed=value;renderSidebar();
+    try{localStorage.setItem(storageKey,collapsed?'1':'0')}catch{}
+  }
+  toggle.addEventListener('click',()=>setCollapsed(!collapsed));
+  // Retain accessible names and native tooltips for icon-only navigation.
+  for(const item of nav.querySelectorAll('.navbtn')){
+    const label=item.textContent.trim();item.title=label;item.setAttribute('aria-label',label);
+  }
+  for(const group of nav.querySelectorAll('details.navskill')){
+    const summary=group.querySelector('summary');
+    const label=summary.textContent.trim();summary.title=label;summary.setAttribute('aria-label',label);
+    for(const node of Array.from(summary.childNodes)){
+      if(node.nodeType===Node.TEXT_NODE&&node.textContent.trim()){
+        const span=document.createElement('span');span.className='sidebar-skill-label';span.textContent=node.textContent;node.replaceWith(span);
+      }
+    }
+    // Clicking a skill icon reveals its original Part 1-4 menu, even if already open.
+    summary.addEventListener('click',event=>{
+      if(!desktop.matches||!collapsed)return;
+      event.preventDefault();setCollapsed(false);
+      for(const other of nav.querySelectorAll('details.navskill'))if(other!==group)other.open=false;
+      group.open=true;
+    });
+  }
+  renderSidebar();
+})();
+
 // One navigation only: the responsive menu is shared by desktop and mobile.
 function dashSyncNav(){const active=page==='core'?'knowledge':page==='errors'||page==='vocab'?'settings':page;document.body.classList.toggle('dashboard-mode',page==='home');dashOriginalSkills.hidden=false;document.querySelectorAll('[data-page]').forEach(b=>{const chosen=b.dataset.page===active;b.classList.toggle('selected',chosen);if(chosen)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});}
 // Track approximate active study time on this device; never synthesize old usage.
